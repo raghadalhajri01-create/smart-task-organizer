@@ -1,0 +1,547 @@
+﻿example_id,expected_task,predicted_task,cosine_similarity
+zarn_meeting_to_actions_test_0000,Revise the creative review brief around a teaser-first cut.,propose a short review,0.5442
+zarn_meeting_to_actions_test_0000,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0000,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0000,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0001,Revise the client onboarding brief around a teaser-first cut.,send a recap with one next step,0.2367
+zarn_meeting_to_actions_test_0001,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0001,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0002,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0002,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0002,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0002,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0003,Revise the vendor sync brief around a teaser-first cut.,call out scope expansion in the notes,0.2919
+zarn_meeting_to_actions_test_0003,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0003,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0003,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0004,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0004,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0004,Confirm whether the proposed review window works for the approval group.,call out scope expansion in the notes,0.0905
+zarn_meeting_to_actions_test_0004,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0005,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0005,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0005,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0005,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0006,Revise the client onboarding brief around a tighter pilot package.,call out scope expansion in the notes,0.197
+zarn_meeting_to_actions_test_0006,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0006,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0006,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0007,Revise the vendor sync brief around a teaser-first cut.,call out scope expansion in the notes,0.2919
+zarn_meeting_to_actions_test_0007,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0007,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0007,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0008,Revise the vendor sync brief around a lightweight review draft.,propose a short review,0.5428
+zarn_meeting_to_actions_test_0008,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0008,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0008,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0009,Revise the campaign planning brief around a lightweight review draft.,send a recap with one next step,0.2462
+zarn_meeting_to_actions_test_0009,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0009,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0010,Revise the creative review brief around a teaser-first cut.,propose a short review,0.5442
+zarn_meeting_to_actions_test_0010,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0010,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0010,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0011,Revise the campaign planning brief around a teaser-first cut.,prepare the scoped cut once the revised brief lands,0.4368
+zarn_meeting_to_actions_test_0011,Prepare the first scoped deliverable and note what proof must stay visible.,call out in the notes if scope expands again,0.3492
+zarn_meeting_to_actions_test_0011,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0011,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0012,Revise the client onboarding brief around a lightweight review draft.,call out scope expansion in the notes,0.2268
+zarn_meeting_to_actions_test_0012,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut once the revised brief lands,0.4085
+zarn_meeting_to_actions_test_0012,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0012,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0013,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0013,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0013,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0014,Revise the campaign planning brief around a lightweight review draft.,call out scope expansion in the notes,0.2148
+zarn_meeting_to_actions_test_0014,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0014,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0014,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0015,Revise the creative review brief around a tighter pilot package.,propose a short review,0.4834
+zarn_meeting_to_actions_test_0015,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0015,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0015,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0016,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0016,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0016,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0017,Revise the creative review brief around a teaser-first cut.,propose a short review,0.5442
+zarn_meeting_to_actions_test_0017,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0017,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0017,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0018,Revise the retrospective brief around a lightweight review draft.,propose a short review,0.6532
+zarn_meeting_to_actions_test_0018,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0018,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0018,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0019,Revise the campaign planning brief around a teaser-first cut.,prepare the scoped cut once the revised brief lands,0.4368
+zarn_meeting_to_actions_test_0019,Prepare the first scoped deliverable and note what proof must stay visible.,call out scope expansion in the notes if it happens,0.3372
+zarn_meeting_to_actions_test_0019,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0019,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0020,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0020,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0020,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0020,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0021,Revise the client onboarding brief around a lightweight review draft.,send a recap with one next step,0.2523
+zarn_meeting_to_actions_test_0021,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0021,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0022,Revise the vendor sync brief around a teaser-first cut.,send a recap with one next step,0.1926
+zarn_meeting_to_actions_test_0022,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0022,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0022,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0023,Revise the client onboarding brief around a teaser-first cut.,call out scope expansion in the notes,0.337
+zarn_meeting_to_actions_test_0023,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0023,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0023,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0024,Revise the retrospective brief around a lightweight review draft.,propose a short review,0.6532
+zarn_meeting_to_actions_test_0024,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0024,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0024,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0025,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0025,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0025,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0026,Revise the retrospective brief around a tighter pilot package.,send a recap with one next step,0.2348
+zarn_meeting_to_actions_test_0026,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0026,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0026,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0027,Revise the campaign planning brief around a tighter pilot package.,call out scope expansion in the notes,0.2252
+zarn_meeting_to_actions_test_0027,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0027,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0027,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0028,Revise the retrospective brief around a teaser-first cut.,send a recap with one next step,0.2667
+zarn_meeting_to_actions_test_0028,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0028,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0028,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0029,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0029,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0029,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0030,Revise the retrospective brief around a teaser-first cut.,send a recap with one next step,0.2667
+zarn_meeting_to_actions_test_0030,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0030,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0030,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0031,Revise the vendor sync brief around a lightweight review draft.,call out scope expansion in the notes,0.203
+zarn_meeting_to_actions_test_0031,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0031,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0031,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0032,Revise the client onboarding brief around a tighter pilot package.,send a recap with one next step,0.1588
+zarn_meeting_to_actions_test_0032,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0032,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0032,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0033,Revise the client onboarding brief around a teaser-first cut.,call out scope expansion in the notes,0.337
+zarn_meeting_to_actions_test_0033,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0033,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0033,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0034,Revise the campaign planning brief around a lightweight review draft.,send a recap with one next step,0.2462
+zarn_meeting_to_actions_test_0034,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0034,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0035,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0035,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0035,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0035,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0036,Revise the campaign planning brief around a teaser-first cut.,call out scope expansion in the notes,0.2927
+zarn_meeting_to_actions_test_0036,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0036,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0036,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0037,Revise the vendor sync brief around a teaser-first cut.,call out scope expansion in the notes,0.2919
+zarn_meeting_to_actions_test_0037,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0037,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0037,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0038,Revise the creative review brief around a teaser-first cut.,prepare the scoped cut once the revised brief lands,0.3722
+zarn_meeting_to_actions_test_0038,Prepare the first scoped deliverable and note what proof must stay visible.,call out in the notes if scope expands again,0.3492
+zarn_meeting_to_actions_test_0038,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0038,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0039,Revise the retrospective brief around a teaser-first cut.,send a recap with one next step,0.2667
+zarn_meeting_to_actions_test_0039,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0039,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0040,Revise the vendor sync brief around a teaser-first cut.,call out scope expansion in the notes,0.2919
+zarn_meeting_to_actions_test_0040,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0040,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0040,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0041,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0041,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0041,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0042,Revise the campaign planning brief around a teaser-first cut.,prepare the scoped cut,0.3671
+zarn_meeting_to_actions_test_0042,Prepare the first scoped deliverable and note what proof must stay visible.,send a recap with one next step,0.2647
+zarn_meeting_to_actions_test_0042,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0042,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0043,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0043,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0043,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0044,Revise the retrospective brief around a tighter pilot package.,call out scope expansion in the notes,0.24
+zarn_meeting_to_actions_test_0044,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0044,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0044,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0045,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0045,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0045,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0045,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0046,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0046,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0046,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0047,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0047,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0047,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0048,Revise the campaign planning brief around a lightweight review draft.,propose a short review,0.5663
+zarn_meeting_to_actions_test_0048,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0048,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0048,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0049,Revise the creative review brief around a lightweight review draft.,propose a short review,0.6329
+zarn_meeting_to_actions_test_0049,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut once the revised brief lands,0.4085
+zarn_meeting_to_actions_test_0049,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0049,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0050,Revise the creative review brief around a lightweight review draft.,send a recap with one next step,0.2333
+zarn_meeting_to_actions_test_0050,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0050,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0051,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0051,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0051,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0052,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0052,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0052,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0053,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0053,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0053,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0053,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0054,Revise the creative review brief around a teaser-first cut.,send a recap with one next step,0.2119
+zarn_meeting_to_actions_test_0054,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0054,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0055,Revise the campaign planning brief around a teaser-first cut.,prepare the scoped cut,0.3671
+zarn_meeting_to_actions_test_0055,Prepare the first scoped deliverable and note what proof must stay visible.,send a recap with one next step,0.2647
+zarn_meeting_to_actions_test_0055,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0056,Revise the retrospective brief around a lightweight review draft.,send a recap with one next step,0.2836
+zarn_meeting_to_actions_test_0056,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0056,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0057,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0057,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0057,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0058,Revise the client onboarding brief around a teaser-first cut.,call out scope expansion in the notes,0.337
+zarn_meeting_to_actions_test_0058,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0058,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0058,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0059,Revise the vendor sync brief around a lightweight review draft.,propose a short review,0.5428
+zarn_meeting_to_actions_test_0059,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0059,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0059,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0060,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0060,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0060,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0061,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0061,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0061,Confirm whether the proposed review window works for the approval group.,call out scope expansion in the notes,0.0905
+zarn_meeting_to_actions_test_0061,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0062,Revise the creative review brief around a teaser-first cut.,propose a short review,0.5442
+zarn_meeting_to_actions_test_0062,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0062,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0062,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0063,Revise the campaign planning brief around a lightweight review draft.,send a recap with one next step,0.2462
+zarn_meeting_to_actions_test_0063,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0063,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0064,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0064,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0064,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0064,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0065,Revise the campaign planning brief around a lightweight review draft.,send a recap with one next step,0.2462
+zarn_meeting_to_actions_test_0065,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0065,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0066,Revise the vendor sync brief around a proof-first recap.,send a recap with one next step,0.4569
+zarn_meeting_to_actions_test_0066,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0066,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0067,Revise the vendor sync brief around a teaser-first cut.,call out scope expansion in the notes,0.2919
+zarn_meeting_to_actions_test_0067,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0067,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0067,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0068,Revise the retrospective brief around a teaser-first cut.,call out scope expansion in notes,0.3068
+zarn_meeting_to_actions_test_0068,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0068,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0068,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0069,Revise the retrospective brief around a teaser-first cut.,call out scope expansion in the notes,0.3374
+zarn_meeting_to_actions_test_0069,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0069,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0069,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0070,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0070,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0070,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0071,Revise the retrospective brief around a lightweight review draft.,send a recap with one next step,0.2836
+zarn_meeting_to_actions_test_0071,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0071,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0072,Revise the vendor sync brief around a lightweight review draft.,send a recap with one next step,0.25
+zarn_meeting_to_actions_test_0072,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0072,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0073,Revise the retrospective brief around a tighter pilot package.,send a recap with one next step,0.2348
+zarn_meeting_to_actions_test_0073,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0073,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0074,Revise the retrospective brief around a teaser-first cut.,prepare the scoped cut once the revised brief lands,0.4217
+zarn_meeting_to_actions_test_0074,Prepare the first scoped deliverable and note what proof must stay visible.,call out scope expansion in the notes if it happens,0.3372
+zarn_meeting_to_actions_test_0074,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0074,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0075,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0075,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0075,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0076,Revise the creative review brief around a lightweight review draft.,propose a short review,0.6329
+zarn_meeting_to_actions_test_0076,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0076,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0076,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0077,Revise the retrospective brief around a lightweight review draft.,send a recap with one next step,0.2836
+zarn_meeting_to_actions_test_0077,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0077,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0077,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0078,Revise the creative review brief around a lightweight review draft.,send a recap with one next step,0.2333
+zarn_meeting_to_actions_test_0078,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0078,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0079,Revise the vendor sync brief around a teaser-first cut.,call out in the notes if scope expands again,0.2713
+zarn_meeting_to_actions_test_0079,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut once the revised brief lands,0.4085
+zarn_meeting_to_actions_test_0079,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0079,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0080,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0080,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0080,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0080,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0081,Revise the vendor sync brief around a lightweight review draft.,send a recap with one next step,0.25
+zarn_meeting_to_actions_test_0081,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0081,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0082,Revise the campaign planning brief around a tighter pilot package.,call out scope expansion in the notes,0.2252
+zarn_meeting_to_actions_test_0082,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0082,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0082,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0083,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0083,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0083,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0083,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0084,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0084,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0084,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0085,Revise the vendor sync brief around a proof-first recap.,send a recap with one next step,0.4569
+zarn_meeting_to_actions_test_0085,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0085,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0085,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0086,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0086,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0086,Confirm whether the proposed review window works for the approval group.,call out scope expansion in the notes,0.0905
+zarn_meeting_to_actions_test_0086,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0087,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0087,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0087,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0088,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0088,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0088,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0088,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0089,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0089,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0089,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0089,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0090,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0090,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0090,Confirm whether the proposed review window works for the approval group.,call out scope expansion in the notes,0.0905
+zarn_meeting_to_actions_test_0090,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0091,Revise the vendor sync brief around a proof-first recap.,send a recap with one next step,0.4569
+zarn_meeting_to_actions_test_0091,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0091,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0091,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0092,Revise the client onboarding brief around a teaser-first cut.,send a recap with one next step,0.2367
+zarn_meeting_to_actions_test_0092,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0092,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0093,Revise the campaign planning brief around a teaser-first cut.,call out scope expansion in the notes,0.2927
+zarn_meeting_to_actions_test_0093,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0093,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0093,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0094,Revise the campaign planning brief around a teaser-first cut.,prepare the scoped cut once the revised brief lands,0.4368
+zarn_meeting_to_actions_test_0094,Prepare the first scoped deliverable and note what proof must stay visible.,call out scope expansion in the notes,0.3102
+zarn_meeting_to_actions_test_0094,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0094,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0095,Revise the creative review brief around a teaser-first cut.,send a recap with one next step,0.2119
+zarn_meeting_to_actions_test_0095,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0095,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0096,Revise the vendor sync brief around a tighter pilot package.,send a recap with one next step,0.1216
+zarn_meeting_to_actions_test_0096,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0096,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0096,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0097,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0097,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0097,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0097,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0098,Revise the vendor sync brief around a teaser-first cut.,call out scope expansion in the notes,0.2919
+zarn_meeting_to_actions_test_0098,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut once the revised brief lands,0.4085
+zarn_meeting_to_actions_test_0098,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0098,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0099,Revise the creative review brief around a lightweight review draft.,propose a short review,0.6329
+zarn_meeting_to_actions_test_0099,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0099,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0099,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0100,Revise the client onboarding brief around a teaser-first cut.,call out in the notes if scope expands again,0.325
+zarn_meeting_to_actions_test_0100,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0100,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0100,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0101,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0101,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0101,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0101,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0102,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0102,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0102,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0103,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0103,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0103,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0104,Revise the campaign planning brief around a lightweight review draft.,send a recap with one next step,0.2462
+zarn_meeting_to_actions_test_0104,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0104,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0105,Revise the creative review brief around a lightweight review draft.,propose a short review,0.6329
+zarn_meeting_to_actions_test_0105,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0105,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0105,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0106,Revise the creative review brief around a tighter pilot package.,propose a short review,0.4834
+zarn_meeting_to_actions_test_0106,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0106,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0106,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0107,Revise the client onboarding brief around a lightweight review draft.,propose a short review,0.602
+zarn_meeting_to_actions_test_0107,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut once the revised brief lands,0.4085
+zarn_meeting_to_actions_test_0107,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0107,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0108,Revise the creative review brief around a teaser-first cut.,propose a short review,0.5442
+zarn_meeting_to_actions_test_0108,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0108,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0108,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0109,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0109,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0109,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0110,Revise the retrospective brief around a teaser-first cut.,call out scope expansion in the notes,0.3374
+zarn_meeting_to_actions_test_0110,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0110,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0110,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0111,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0111,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0111,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0112,Revise the retrospective brief around a teaser-first cut.,call out scope expansion in notes,0.3068
+zarn_meeting_to_actions_test_0112,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0112,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0112,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0113,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0113,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0113,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0114,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0114,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0114,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0115,Revise the retrospective brief around a teaser-first cut.,call out scope expansion in the notes,0.3374
+zarn_meeting_to_actions_test_0115,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0115,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0115,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0116,Revise the campaign planning brief around a teaser-first cut.,call out scope expansion in the notes,0.2927
+zarn_meeting_to_actions_test_0116,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0116,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0116,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0117,Revise the client onboarding brief around a teaser-first cut.,call out scope expansion in notes,0.3153
+zarn_meeting_to_actions_test_0117,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0117,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0117,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0118,Revise the client onboarding brief around a tighter pilot package.,send a recap with one next step,0.1588
+zarn_meeting_to_actions_test_0118,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0118,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0118,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0119,Revise the vendor sync brief around a proof-first recap.,send a recap with one next step,0.4569
+zarn_meeting_to_actions_test_0119,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0119,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0120,Revise the retrospective brief around a teaser-first cut.,call out scope expansion in the notes,0.3374
+zarn_meeting_to_actions_test_0120,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0120,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0120,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0121,Revise the vendor sync brief around a lightweight review draft.,propose a short review,0.5428
+zarn_meeting_to_actions_test_0121,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0121,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0121,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0122,Revise the campaign planning brief around a teaser-first cut.,call out scope expansion in the notes,0.2927
+zarn_meeting_to_actions_test_0122,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0122,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0122,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0123,Revise the campaign planning brief around a lightweight review draft.,send a recap with one next step,0.2462
+zarn_meeting_to_actions_test_0123,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0123,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0124,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0124,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0124,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0124,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0125,Revise the campaign planning brief around a tighter pilot package.,send a recap with one next step,0.1584
+zarn_meeting_to_actions_test_0125,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0125,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0125,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0126,Revise the client onboarding brief around a teaser-first cut.,call out scope expansion in the notes,0.337
+zarn_meeting_to_actions_test_0126,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0126,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0126,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0127,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0127,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0127,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0128,Revise the retrospective brief around a teaser-first cut.,send a recap with one next step,0.2667
+zarn_meeting_to_actions_test_0128,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0128,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0129,Revise the campaign planning brief around a tighter pilot package.,call out scope expansion in notes,0.1851
+zarn_meeting_to_actions_test_0129,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0129,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0129,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0130,Revise the campaign planning brief around a teaser-first cut.,call out scope expansion in the notes,0.2927
+zarn_meeting_to_actions_test_0130,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0130,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0130,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0131,Revise the client onboarding brief around a proof-first recap.,send a recap with one next step,0.4657
+zarn_meeting_to_actions_test_0131,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0131,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0131,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0132,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0132,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0132,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0133,Revise the client onboarding brief around a lightweight review draft.,call out scope expansion in the notes,0.2268
+zarn_meeting_to_actions_test_0133,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0133,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0133,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0134,Revise the client onboarding brief around a lightweight review draft.,send a recap with one next step,0.2523
+zarn_meeting_to_actions_test_0134,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0134,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0134,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0135,Revise the retrospective brief around a teaser-first cut.,send a recap with one next step,0.2667
+zarn_meeting_to_actions_test_0135,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0135,Confirm whether the proposed review window works for the approval group.,clean room,0.0692
+zarn_meeting_to_actions_test_0135,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0136,Revise the vendor sync brief around a proof-first recap.,send a recap with one next step,0.4569
+zarn_meeting_to_actions_test_0136,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0136,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0137,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0137,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0137,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0138,Revise the campaign planning brief around a proof-first recap.,send a recap with one next step,0.4233
+zarn_meeting_to_actions_test_0138,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0138,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0139,Revise the retrospective brief around a tighter pilot package.,send a recap with one next step,0.2348
+zarn_meeting_to_actions_test_0139,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0139,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0140,Revise the retrospective brief around a proof-first recap.,send a recap with one next step,0.4765
+zarn_meeting_to_actions_test_0140,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0140,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0141,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0141,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0141,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0141,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0142,Revise the creative review brief around a lightweight review draft.,propose a short review,0.6329
+zarn_meeting_to_actions_test_0142,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut once the revised brief lands,0.4085
+zarn_meeting_to_actions_test_0142,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0142,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0143,Revise the vendor sync brief around a tighter pilot package.,send a recap with one next step,0.1216
+zarn_meeting_to_actions_test_0143,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0143,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0143,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0144,Revise the creative review brief around a lightweight review draft.,propose a short review,0.6329
+zarn_meeting_to_actions_test_0144,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0144,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0144,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0145,Revise the vendor sync brief around a lightweight review draft.,send a recap with one next step,0.25
+zarn_meeting_to_actions_test_0145,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0145,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0146,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0146,Confirm whether the proposed review window works for the approval group.,send a recap with one next step,0.1978
+zarn_meeting_to_actions_test_0146,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0147,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0147,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0147,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0147,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0148,Revise the client onboarding brief around a tighter pilot package.,call out scope expansion in the notes,0.197
+zarn_meeting_to_actions_test_0148,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0148,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0148,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194
+zarn_meeting_to_actions_test_0149,Revise the creative review brief around a proof-first recap.,send a recap with one next step,0.4149
+zarn_meeting_to_actions_test_0149,Prepare the first scoped deliverable and note what proof must stay visible.,prepare the scoped cut,0.4148
+zarn_meeting_to_actions_test_0149,Confirm whether the proposed review window works for the approval group.,propose a short review,0.4364
+zarn_meeting_to_actions_test_0149,Send the recap and log unresolved blockers in the tracker.,log the blocker explicitly in the tracker,0.7194

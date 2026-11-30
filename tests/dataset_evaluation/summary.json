@@ -1,0 +1,16 @@
+{
+  "test_meetings": 150,
+  "completed_meetings": 150,
+  "failed_meetings": 0,
+  "method": "Exact task-text matching after lowercase and whitespace normalization.",
+  "metric_scope": "Successfully processed meetings only; unique tasks within each meeting.",
+  "categories_evaluated": false,
+  "deadlines_evaluated": false,
+  "correct_task_texts": 0,
+  "expected_unique_tasks": 600,
+  "predicted_unique_tasks": 568,
+  "task_text_precision": 0.0,
+  "task_text_recall": 0.0,
+  "task_text_f1": 0.0,
+  "limitation": "Equivalent tasks with different wording count as mismatches."
+}

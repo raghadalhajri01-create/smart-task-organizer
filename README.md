@@ -174,6 +174,48 @@ See:
 - tests/evaluation_report.md
 - tests/interface_test_report.md
 
+### Evaluation on the Public Dataset
+
+We also evaluated task extraction on all 150 meetings in
+the cleaned dataset's test split. All meetings completed
+without processing errors.
+
+Exact task-text precision, recall, and F1 were 0%.
+This comparison required identical task wording after
+lowercasing and whitespace normalization.
+
+An additional comparison used
+sentence-transformers/all-MiniLM-L6-v2 with maximum-weight
+one-to-one matching between reference and predicted tasks.
+The descriptive similarity score was 0.400.
+
+This score is not accuracy and does not evaluate categories
+or deadlines. Wording differences, merged or split actions,
+and reference information absent from the input limit the
+interpretation of both comparisons.
+
+These results are separate from the five-case evaluation.
+
+Scripts and saved results:
+- tests/evaluate_dataset.py
+- tests/evaluate_saved_semantic.py
+- tests/dataset_evaluation/
+
+Additional evaluation dependencies:
+
+    python -m pip install sentence-transformers scipy
+
+Run dataset extraction:
+
+    python tests/evaluate_dataset.py
+
+Compare the saved task outputs:
+
+    python tests/evaluate_saved_semantic.py
+
+The extraction script saves completed results for resuming.
+The similarity model downloads on first use.
+
 ## Limitations
 - The project is designed and evaluated for English inputs.
 - AI extraction and classification can contain errors.

@@ -1,0 +1,4384 @@
+[
+  {
+    "example_id": "zarn_meeting_to_actions_test_0000",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37525065541267394,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5442
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0001",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.34274793416261673,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2367
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0002",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4963829815387726,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0003",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40599244087934494,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2919
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0004",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.42530788481235504,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.0905
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0005",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3971064448356628,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in the notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0006",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.382275253534317,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a tighter pilot package.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.197
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0007",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40599244087934494,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2919
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0008",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4687240906059742,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5428
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0009",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3451181910932064,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2462
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0010",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37525065541267394,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5442
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in the notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0011",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4258023127913475,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4368
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "call out in the notes if scope expands again",
+        "cosine_similarity": 0.3492
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0012",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3881188780069351,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a lightweight review draft.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2268
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4085
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0013",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a teaser-first cut."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0014",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.38671546801924706,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2148
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0015",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4538547731935978,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a tighter pilot package.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4834
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0016",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3893866315484047,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0017",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37525065541267394,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5442
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0018",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.49632403627038,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6532
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0019",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4228098914027214,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4368
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "call out scope expansion in the notes if it happens",
+        "cosine_similarity": 0.3372
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0020",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4963829815387726,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0021",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.34664735943078995,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2523
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0022",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4408213384449482,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1926
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0023",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.417276568710804,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.337
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0024",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.49632403627038,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6532
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0025",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3893866315484047,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0026",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.45136118680238724,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2348
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0027",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.38930704444646835,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a tighter pilot package.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2252
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0028",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3675390277057886,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2667
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0029",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the creative review brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0030",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3675390277057886,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2667
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0031",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.38376083225011826,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.203
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0032",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.43237101286649704,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1588
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0033",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.417276568710804,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.337
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0034",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3451181910932064,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2462
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0035",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.5117908343672752,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0036",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40618083626031876,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2927
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0037",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40599244087934494,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2919
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0038",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3754317104816437,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.3722
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "call out in the notes if scope expands again",
+        "cosine_similarity": 0.3492
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0039",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.35023876279592514,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2667
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0040",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40599244087934494,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2919
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0041",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a teaser-first cut."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0042",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4468962326645851,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.3671
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2647
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0043",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3999779149889946,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0044",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3930167444050312,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a tighter pilot package.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.24
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0045",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.41727817989885807,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0046",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the campaign planning brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0047",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.4026813581585884,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0048",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4745992012321949,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5663
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0049",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3917123258113861,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6329
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4085
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in the notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0050",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3418888971209526,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2333
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0051",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.38727350533008575,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0052",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.4026813581585884,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0053",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4984961077570915,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0054",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.33653130382299423,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2119
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0055",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3377867564558983,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.3671
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2647
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0056",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.35447172075510025,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2836
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0057",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.38727350533008575,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0058",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.417276568710804,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.337
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0059",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4687240906059742,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5428
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0060",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3893866315484047,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0061",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4120131582021713,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.0905
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0062",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37525065541267394,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5442
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0063",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3451181910932064,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2462
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0064",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.5117908343672752,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0065",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3451181910932064,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2462
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0066",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3977820798754692,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4569
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0067",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40599244087934494,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2919
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0068",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37549964189529417,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in notes",
+        "cosine_similarity": 0.3068
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0069",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.41735469549894333,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.3374
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0070",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the campaign planning brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0071",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.35447172075510025,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2836
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0072",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.34605254605412483,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.25
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0073",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3422517105937004,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2348
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0074",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.41903188079595566,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4217
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "call out scope expansion in the notes if it happens",
+        "cosine_similarity": 0.3372
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0075",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0076",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.49123408272862434,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6329
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0077",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3717719856649637,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2836
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0078",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3418888971209526,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2333
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0079",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.36712915301322935,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out in the notes if scope expands again",
+        "cosine_similarity": 0.2713
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4085
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0080",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4984961077570915,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0081",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.34605254605412483,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.25
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0082",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.35917008221149443,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a tighter pilot package.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2252
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0083",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4045737702399492,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0084",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3893866315484047,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0085",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.506891556084156,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4569
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0086",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.42530788481235504,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.0905
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0087",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a teaser-first cut."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0088",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.5090873911976814,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0089",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.39879693984985354,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0090",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4120131582021713,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.0905
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0091",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.506891556084156,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4569
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0092",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.34274793416261673,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2367
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0093",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40618083626031876,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2927
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0094",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3805687963962555,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4368
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.3102
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0095",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.33653130382299423,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2119
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0096",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4230695478618145,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1216
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0097",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.5090873911976814,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0098",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40439868718385696,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2919
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4085
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0099",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.49123408272862434,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6329
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0100",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4142737165093422,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "call out in the notes if scope expands again",
+        "cosine_similarity": 0.325
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0101",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.40943269729614257,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "log the blocker explicitly"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0102",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the campaign planning brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0103",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the client onboarding brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0104",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3451181910932064,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2462
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0105",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.49123408272862434,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6329
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0106",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4538547731935978,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a tighter pilot package.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4834
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0107",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.38553311228752135,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.602
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4085
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in the notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0108",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37525065541267394,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a teaser-first cut.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5442
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0109",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0110",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.41735469549894333,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.3374
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0111",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3999779149889946,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0112",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.37549964189529417,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in notes",
+        "cosine_similarity": 0.3068
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0113",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3999779149889946,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0114",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3893866315484047,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0115",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3816082000732422,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.3374
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0116",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40618083626031876,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2927
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0117",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3772007644176483,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in notes",
+        "cosine_similarity": 0.3153
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0118",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.43237101286649704,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1588
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0119",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3977820798754692,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4569
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0120",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.41735469549894333,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.3374
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0121",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4687240906059742,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.5428
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0122",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40618083626031876,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2927
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0123",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3451181910932064,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2462
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0124",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.5117908343672752,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0125",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4322577565908432,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1584
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0126",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.417276568710804,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.337
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0127",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a teaser-first cut."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0128",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.35023876279592514,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2667
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0129",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3511518776416779,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a tighter pilot package.",
+        "predicted_task": "call out scope expansion in notes",
+        "cosine_similarity": 0.1851
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0130",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.40618083626031876,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a teaser-first cut.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2927
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0131",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.5090873911976814,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4657
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0132",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the vendor sync brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0133",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3897126279771328,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a lightweight review draft.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.2268
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0134",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3639476243406534,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2523
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0135",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.3675390277057886,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a teaser-first cut.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2667
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "clean room",
+        "cosine_similarity": 0.0692
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0136",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3977820798754692,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4569
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0137",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the client onboarding brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0138",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3893866315484047,
+    "pairs": [
+      {
+        "expected_task": "Revise the campaign planning brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4233
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0139",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3422517105937004,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.2348
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0140",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.4026813581585884,
+    "pairs": [
+      {
+        "expected_task": "Revise the retrospective brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4765
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0141",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3971064448356628,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in the notes"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0142",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.39171231389045713,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6329
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut once the revised brief lands",
+        "cosine_similarity": 0.4085
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "call out scope expansion in the notes if it happens"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0143",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4230695478618145,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a tighter pilot package.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1216
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0144",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.49123408272862434,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a lightweight review draft.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.6329
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0145",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.34605254605412483,
+    "pairs": [
+      {
+        "expected_task": "Revise the vendor sync brief around a lightweight review draft.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.25
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Confirm whether the proposed review window works for the approval group."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0146",
+    "expected_count": 4,
+    "predicted_count": 3,
+    "descriptive_similarity": 0.3330145962536335,
+    "pairs": [
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.1978
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [
+      "Revise the creative review brief around a tighter pilot package."
+    ],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0147",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4963829815387726,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0148",
+    "expected_count": 4,
+    "predicted_count": 5,
+    "descriptive_similarity": 0.3535446494817734,
+    "pairs": [
+      {
+        "expected_task": "Revise the client onboarding brief around a tighter pilot package.",
+        "predicted_task": "call out scope expansion in the notes",
+        "cosine_similarity": 0.197
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": [
+      "send a recap with one next step"
+    ]
+  },
+  {
+    "example_id": "zarn_meeting_to_actions_test_0149",
+    "expected_count": 4,
+    "predicted_count": 4,
+    "descriptive_similarity": 0.4963829815387726,
+    "pairs": [
+      {
+        "expected_task": "Revise the creative review brief around a proof-first recap.",
+        "predicted_task": "send a recap with one next step",
+        "cosine_similarity": 0.4149
+      },
+      {
+        "expected_task": "Prepare the first scoped deliverable and note what proof must stay visible.",
+        "predicted_task": "prepare the scoped cut",
+        "cosine_similarity": 0.4148
+      },
+      {
+        "expected_task": "Confirm whether the proposed review window works for the approval group.",
+        "predicted_task": "propose a short review",
+        "cosine_similarity": 0.4364
+      },
+      {
+        "expected_task": "Send the recap and log unresolved blockers in the tracker.",
+        "predicted_task": "log the blocker explicitly in the tracker",
+        "cosine_similarity": 0.7194
+      }
+    ],
+    "unpaired_expected": [],
+    "unpaired_predicted": []
+  }
+]

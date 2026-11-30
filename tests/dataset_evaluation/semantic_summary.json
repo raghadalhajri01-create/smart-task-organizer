@@ -1,0 +1,17 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "meetings_available": 150,
+  "meetings_scored": 150,
+  "failed_meetings": 0,
+  "both_empty_meetings": 0,
+  "descriptive_similarity": 0.3996002904208335,
+  "method": "Maximum-weight one-to-one task matching using cosine similarity. Negative similarities are clipped to zero. Unpaired tasks contribute zero. The overall score is weighted by max(reference count, prediction count).",
+  "limitations": [
+    "This is a descriptive similarity score, not accuracy.",
+    "High similarity does not prove factual correctness.",
+    "Dates and categories are not evaluated.",
+    "Merged or split actions affect one-to-one matching.",
+    "Reference actions may contain information absent from input.",
+    "Only saved successful results are scored."
+  ]
+}
