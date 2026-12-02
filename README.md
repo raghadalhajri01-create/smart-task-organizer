@@ -221,7 +221,7 @@ The similarity model downloads on first use.
 - AI extraction and classification can contain errors.
 - Deadline wording differences can affect strict evaluation.
 - The public dataset does not contain category labels.
-- The recorded AI evaluation covers only five cases.
+- - The initial evaluation covers five manually prepared cases. An additional dataset-based evaluation covers 150 test meetings, with limitations described above.
 - Long documents may exceed the processing time limit.
 - Scanned PDFs may not provide extractable text.
 - DOCX extraction currently reads paragraph text.
